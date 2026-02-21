@@ -67,6 +67,14 @@ VALUES ('myapp', 'My App', 'https://myapp.example.com/callback', 'https://myapp.
 
 Then link users to `/login?app=myapp` — the login page will show the app's name, logo, and accent color.
 
+## Integration Guides
+
+See **[docs/use-cases.md](docs/use-cases.md)** for detailed implementation guides covering:
+
+* **Standard web site / app** — redirect-based login with cookie or token handling
+* **API-only clients** — mobile apps, CLI tools, and service-to-service auth
+* **MCP client / server** — authenticating Model Context Protocol tool calls
+
 ## Project Structure
 
 ```
