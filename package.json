@@ -1,0 +1,20 @@
+{
+  "name": "login_server",
+  "version": "1.0.0",
+  "description": "Ecosystem login server with database backend",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cookie-parser": "^1.4.6",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.7.0",
+    "pg": "^8.12.0"
+  }
+}
